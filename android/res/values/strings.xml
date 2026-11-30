@@ -1,6 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-  <string name="app_name">kotlincrypt</string>
-    <string name="start_libgdx_game">Start libGDX Game</string>
-    <string name="settings">settings</string>
+    <string name="app_name">Kotlin Crypt</string>
+    <string name="game_title">KOTLIN CRYPT</string>
+    <string name="start_libgdx_game">▶ START GAME</string>
+    <string name="settings"> SETTINGS</string>
+    <string name="exit_game">EXIT GAME</string>
+    <string name="footer_text">Made with Kotlin &amp; libGDX </string>
+    <string name="settings_title">-- GAME SETTINGS --</string>
+    <string name="master_volume">Master Volume: %1$d%%</string>
+    <string name="music_volume">Music Volume: %1$d%%</string>
+    <string name="save_and_back">SAVE </string>
+    <string name="reset_defaults">RESET DEFAULTS</string>
+    <string name="ok">OK</string>
 </resources>
